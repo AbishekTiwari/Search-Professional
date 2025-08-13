@@ -220,7 +220,7 @@ const Profile: React.FC = () => {
             )}
 
             {/* Projects Section */}
-            /*dhsadhaouid?sadokfnsafnaf*/
+            
             {profileData.projects && (
               <div className="bg-white rounded-2xl shadow-lg p-6">
                 <div className="flex items-center mb-6">
